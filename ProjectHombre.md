@@ -10,3 +10,13 @@ This is the alpha release. Internal review only
 ### Fixed
 1. We fixed camera issue
 1. We fixed race condition problems
+
+## [1.3.0-rc] - 21/10/2021
+This is the first release. Public version
+### Added
+1. Feedback system
+2. Analysis and performance review
+### Changed
+1. Minimum age requirement to join (Now 18)
+### Fixed
+1. Age range control
