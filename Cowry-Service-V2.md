@@ -5,6 +5,7 @@ This is not the very first release. This is however the very first release after
 ### Added
 1. Added profile Image upload
 1. Gender now update-able in `update-self`
+2. Notifications for topup and tranfer
 ### Changed
 
 ### Fixed
