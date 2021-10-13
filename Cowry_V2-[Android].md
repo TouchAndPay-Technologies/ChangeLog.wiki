@@ -7,7 +7,7 @@ This release fixes some user experience issues on the Mobile application for and
 2. Pull down to refresh notifications screen.
 3. User Phone number field has been added to profile.
 ### Changed
-1. On Pay with Phone screen, **ScanQR Out tab** has been renamed to **Tickets**
+1. On Pay with Phone screen, **ScanQR Out** tab has been renamed to **Tickets**
 2. On top up wallet, the wait time for bank top-up to reflect has been changed to 5 - 15mins.
 ### Fixed
 1. When application is closed and reopened, it is filled with the QR of the most recent ticket. The scanned ticket no longer disappears from the **Tickets** Tab(formerly ScanQR out).
