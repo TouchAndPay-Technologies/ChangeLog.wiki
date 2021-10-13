@@ -9,4 +9,12 @@ This is not the very first release. This is however the very first release after
 1. `sync/transactions` endpoint will now accept `plateNumber` as a parameter
 2. `sync/transactions` endpoint will now accept `itemID` as a value of `0` for debt payment
 ### Fixed
-1. PlateNumber inconsistencies 
+1. PlateNumber inconsistencies
+## [2.2.0-rc] - 12/10/2021
+
+### Added
+1. Added `debt` to `registered-customer/` route
+### Changed
+
+### Fixed
+1. debt calculator library
