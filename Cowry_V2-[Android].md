@@ -1,5 +1,29 @@
 # Cowry_V2 (Android) Change Log
  All notable changes to this project will be documented in this file
+
+## [2.1.0] - 13/12/2021
+This release includes some new features included on the app. 
+### Added
+1. Inter State Bookings.
+    - This allow user to book an Inter State trip from within the application.
+    - Users can fill out bus manifest.
+    - Users can also see log of trips booked.
+2. Merchant Pay
+    - This allow users to pay for goods and services from within the application by scanning QR with phone. Money is in turn deducted from the wallet.
+    - Users can also see log of items paid for from within the application.
+3. Charter 
+    - Phone number added for users to call if they need to charter BRT buses for an event or any occassion. This phone number redirects to one of the customer support lines.
+4. Day Pass
+    - This allow user to buy a bulk ticket at a discounted price to be used within a day. 
+    - If a user is subscribed to a day pass, the balance will be displayed among the cards on the dashboard.
+
+### Changed
+1. What's new session has been updated with the new features on the Application.
+
+### Fixed
+1. Card Transactions whole screen is now scrollable.
+
+############################################################################################
 ## [2.0.6] - 18/10/2021
 This release fixes some user experience issues on the Mobile application for android users.
 ### Added
