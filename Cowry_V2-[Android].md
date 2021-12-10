@@ -23,7 +23,7 @@ This release includes some new features included on the app.
 ### Fixed
 1. Card Transactions whole screen is now scrollable.
 
-############################################################################################
+
 ## [2.0.6] - 18/10/2021
 This release fixes some user experience issues on the Mobile application for android users.
 ### Added
