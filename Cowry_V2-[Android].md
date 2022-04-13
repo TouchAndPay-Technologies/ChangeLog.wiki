@@ -1,6 +1,16 @@
 # Cowry_V2 (Android) Change Log
  All notable changes to this project will be documented in this file
 
+## [2.2.1] - 12/04/2022
+This release includes some new features included on the app. 
+### Added
+1. Inter State Bookings.
+    - Added MasterCard as a payment option to Topup Wallet
+
+### Changed
+1. What's new session has been updated with sliders that shows new features on the application.
+
+
 ## [2.1.0] - 13/12/2021
 This release includes some new features included on the app. 
 ### Added
