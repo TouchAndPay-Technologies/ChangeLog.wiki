@@ -1,6 +1,23 @@
 # Cowry_V2 (Android) Change Log
  All notable changes to this project will be documented in this file
 
+## [2.2.2] - 23/05/2022
+This release includes some new features included on the app. 
+### Added
+1. Pay with Vendy
+    - Allow customers to topup their wallet from their bank using USSD code. 
+2. Pay with Sterling wallet
+    - Allow customers to topup their wallet from their sterling bank virtual wallet.
+
+### Changed
+1. Bookings option now **Inter State Bookings**
+2. Trip details added to trip summary modal
+3. Trip details added to trip summary in booking transactions.
+4. Former and Current Wallet Balance added to Merchant Pay Transactions
+
+### Fixed
+1. The date on Merchant Pay transactions now report the correct transaction date. That is, the date transaction happened.
+
 ## [2.2.1] - 12/04/2022
 This release includes some new features included on the app. 
 ### Added
