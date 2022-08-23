@@ -1,6 +1,26 @@
 # Cowry_V2 (Android) Change Log
  All notable changes to this project will be documented in this file
 
+## [2.3.6] - 23/08/2022
+This release includes some new features included on the app. 
+### Added
+1. Dark Mode on the App
+2. Direct Chat with Customer Support 
+3. Community Service
+    - Social media service for all customers within the app.
+4. Customer can now pay with their cards using the Cellulant as a top-up option.
+5. Charges applied to each top-up option are shown on the top-up screen. 
+
+### Changed
+1. App design changed.
+2. Bank Log added to the transactions tab.
+3. More information about the Inter State trip added to view details screen. Note: Details set by operations team.
+4. Appearance settings (Light or Dark mode) can be changed within the app.
+
+### Fixed
+
+
+
 ## [2.2.2] - 23/05/2022
 This release includes some new features included on the app. 
 ### Added
