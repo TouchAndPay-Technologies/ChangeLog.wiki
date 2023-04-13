@@ -1,7 +1,7 @@
 # Cowry_V2 (Android) Change Log
  All notable changes to this project will be documented in this file
 
-## [2.4.1] - 04/04/2023
+## [2.4.1] - 13/04/2023
 This release includes some new features included on the app. 
 ### Added
 
