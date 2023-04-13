@@ -1,7 +1,19 @@
 # Cowry_V2 (Android) Change Log
  All notable changes to this project will be documented in this file
 
-## [2.3.7] - 04/04/2023
+## [2.4.1] - 04/04/2023
+This release includes some new features included on the app. 
+### Added
+
+### Changed
+
+### Fixed
+1. Login issues fixed.
+2. Signup issues fixed.
+3. Topup screen not loading fixed.
+
+
+## [2.4.0] - 04/04/2023
 This release includes some new features included on the app. 
 ### Added
 1. Rail Module:  
