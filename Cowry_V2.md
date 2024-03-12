@@ -121,3 +121,19 @@ This release fixes some user experience issues on the Mobile application for and
 1. When application is closed and reopened, it is filled with the QR of the most recent ticket. The scanned ticket no longer disappears from the **Tickets** Tab(formerly ScanQR out).
 2. Update Profile now updating user profile.
 
+## [2.4.6] - 12/03/2024
+
+This release introduces new features and fixes to known bugs
+### Added
+1. PostPaid Module
+2. HCE Card Module:  
+        This feature is only available on the ANDROID platform, so therefore, IOS users will not be able to see it nor access it.
+
+### Changed
+1. Pay with Phone screen has been moved to the tickets screen, it now appears has a tab. (you can access this via the home screen, click on 
+   tickets.
+
+### Fixed
+1. When user present the QR code on the phone for scanning in Dark mode, an error occurs. A fix for that has been introduced.
+2. Fixed some minor text overflows.
+
