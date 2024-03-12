@@ -134,6 +134,6 @@ This release introduces new features and fixes to known bugs
    tickets.
 
 ### Fixed
-1. When user present the QR code on the phone for scanning in Dark mode, an error occurs. A fix for that has been introduced.
+1. When user presents the QR code on the phone for scanning in Dark mode, an error occurs. A fix for that has been introduced.
 2. Fixed some minor text overflows.
 
